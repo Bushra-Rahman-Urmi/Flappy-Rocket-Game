@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">🚀 Flappy Rocket</div>
+
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="game.html">Play Game</a></li>
+    <li><a href="about.html">How to Play</a></li>
+  </ul>
+</nav>
+
+<div id="startScreen">
+  <h1>🚀 Flappy Rocket</h1>
+  <button onclick="startGame()">Start Game</button>
+</div>
+
+<div class="game">
+
+  <h3>Score: <span id="score">0</span></h3>
+  <h3>High Score: <span id="highScore">0</span></h3>
+
+  <div id="gameArea">
+    <div id="rocket">🚀</div>
+  </div>
+
+  <button id="restartBtn" onclick="restartGame()">Restart</button>
+  <div id="gameOver" style="display:none;">
+    <h2>💥 Game Over</h2>
+    <p id="finalScore"></p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
